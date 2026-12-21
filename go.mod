@@ -5,7 +5,7 @@ go 1.27.1
 godebug x509negativeserial=1
 
 require (
-	github.com/go-sql-driver/mysql v1.10.2
+	github.com/go-sql-driver/mysql v1.11.0
 	github.com/godror/godror v0.54.0
 	github.com/lib/pq v1.12.3
 	github.com/mattn/go-sqlite3 v1.14.53
